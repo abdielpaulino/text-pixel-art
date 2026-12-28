@@ -1,0 +1,59 @@
+# Master legend. One line per character: character, space, color.
+# "# ramp name: chars" lists the tones from DARK to LIGHT.
+# Never reuse a character for another color: that changes every item in the game.
+. transparent
+k #1a1428
+# ramp purple: 01234
+0 #22112f
+1 #351c4d
+2 #4c2a6e
+3 #713a94
+4 #a650b4
+# ramp paper: abcd
+a #6b5a4e
+b #a18a78
+c #d1bfa3
+d #f3e8cf
+# ramp steel: efgh
+e #56607f
+f #8b9ab8
+g #c3d0e2
+h #f4f8ff
+# ramp gold: mnopq
+m #7d4f22
+n #b57a2c
+o #dfa93f
+p #f3cd62
+q #fff0a8
+# ramp leather: wxyz
+w #3f2430
+x #6b3d35
+y #9a6240
+z #cb9058
+# ramp skin: stuv
+s #8a4a44
+t #c47a5a
+u #eba982
+v #ffd6b0
+# ramp blue: ABCD
+A #1b3f73
+B #2272a3
+C #42b4d6
+D #b4f4fa
+# ramp green: EFGH
+E #17434a
+F #257a4c
+G #5cb84e
+H #c3ea78
+# ramp red: RSTU
+R #571a3a
+S #9e2440
+T #df4349
+U #ff9a7c
+# ramp fire: 5678
+5 #a8321f
+6 #e8641f
+7 #ffab2e
+8 #fff08a
+# ramp white: 9
+9 #ffffff
